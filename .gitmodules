@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "dialtone"]
+	path = dialtone
+	url = https://github.com/gojiplus/dialtone
 [submodule "idcheck"]
 	path = idcheck
 	url = https://github.com/gojiplus/idcheck
